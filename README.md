@@ -21,6 +21,8 @@ dotnet add package Redakas.Graphs
 
 It targets .NET 10.
 
+The latest release (1.0.613) doesn't have A* yet. To use it, as in the example below, clone the repository and reference `src/Redakas.Graphs/Redakas.Graphs.csproj` from your project. Everything else in the list above is in the package.
+
 ## Example
 
 Find the cheapest route from A to C, where going through B is cheaper than the direct road:
